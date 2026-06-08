@@ -87,5 +87,5 @@ renováveis, antecipar falhas e automatizar decisões — é diretamente aplicá
 
 ## 👥 Integrantes
 
-- *(Nome completo — RM)*
-- *(Nome completo — RM)*
+- *(Ricardo Algazi dos Santos — 569600)*
+- *(Nathan Guilherme werner — 572925)*
